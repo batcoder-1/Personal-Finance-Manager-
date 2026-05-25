@@ -1,0 +1,7 @@
+com/financemanager/service/CategoryServiceTest.class
+com/financemanager/service/SavingsGoalServiceTest.class
+com/financemanager/controller/TransactionControllerTest.class
+com/financemanager/controller/AuthControllerTest.class
+com/financemanager/service/AuthServiceTest.class
+com/financemanager/service/TransactionServiceTest.class
+com/financemanager/controller/CategoryControllerTest.class

@@ -1,0 +1,878 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------< com.financemanager:personal-finance-manager >-------------
+[INFO] Building Personal Finance Manager 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ personal-finance-manager ---
+[INFO] Deleting /home/naman/aman_tiwari/personal-finance-manager/target
+[INFO] 
+[INFO] --- jacoco:0.8.10:prepare-agent (default) @ personal-finance-manager ---
+[INFO] argLine set to -javaagent:/home/naman/.m2/repository/org/jacoco/org.jacoco.agent/0.8.10/org.jacoco.agent-0.8.10-runtime.jar=destfile=/home/naman/aman_tiwari/personal-finance-manager/target/jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ personal-finance-manager ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ personal-finance-manager ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 45 source files with javac [debug release 17] to target/classes
+[WARNING] /home/naman/aman_tiwari/personal-finance-manager/src/main/java/com/financemanager/entity/User.java:[50,30] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[WARNING] /home/naman/aman_tiwari/personal-finance-manager/src/main/java/com/financemanager/entity/User.java:[53,27] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[WARNING] /home/naman/aman_tiwari/personal-finance-manager/src/main/java/com/financemanager/entity/User.java:[56,30] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[WARNING] /home/naman/aman_tiwari/personal-finance-manager/src/main/java/com/financemanager/entity/Category.java:[49,30] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ personal-finance-manager ---
+[INFO] skip non existing resourceDirectory /home/naman/aman_tiwari/personal-finance-manager/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ personal-finance-manager ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 7 source files with javac [debug release 17] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.0.0-M9:test (default-test) @ personal-finance-manager ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.financemanager.controller.CategoryControllerTest
+01:11:44.969 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.financemanager.controller.CategoryControllerTest]: CategoryControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+01:11:45.082 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.financemanager.PersonalFinanceManagerApplication for test class com.financemanager.controller.CategoryControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-05-26 01:11:45 - Starting CategoryControllerTest using Java 17.0.19 with PID 92487 (started by naman in /home/naman/aman_tiwari/personal-finance-manager)
+2026-05-26 01:11:45 - Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-05-26 01:11:45 - No active profile set, falling back to 1 default profile: "default"
+2026-05-26 01:11:46 - 
+
+Using generated security password: fa2dff1c-17a1-442b-a2b2-1e0203d6cd6a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-26 01:11:47 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7b0d42b6, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@179af25f, org.springframework.security.web.context.SecurityContextHolderFilter@5035c23c, org.springframework.security.web.header.HeaderWriterFilter@57283e4, org.springframework.web.filter.CorsFilter@6a73f164, org.springframework.security.web.csrf.CsrfFilter@10c9bd51, org.springframework.security.web.authentication.logout.LogoutFilter@72412c3d, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@1ececb56, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@673ce246, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@fbb585e, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@2e7a6dcd, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4d8458a1, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2d2c794d, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1e32a3ed, org.springframework.security.web.access.ExceptionTranslationFilter@5baabba, org.springframework.security.web.access.intercept.AuthorizationFilter@31084f37]
+2026-05-26 01:11:47 - Initializing Spring TestDispatcherServlet ''
+2026-05-26 01:11:47 - Initializing Servlet ''
+2026-05-26 01:11:47 - Completed initialization in 1 ms
+2026-05-26 01:11:47 - Started CategoryControllerTest in 2.042 seconds (process running for 2.868)
+2026-05-26 01:11:47 - Created HttpSession as SecurityContext is non-default
+2026-05-26 01:11:47 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@75b05ec7]
+2026-05-26 01:11:47 - Securing POST /api/categories
+2026-05-26 01:11:47 - Cache miss for REQUEST dispatch to '/api/categories' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-05-26 01:11:47 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:47 - Secured POST /api/categories
+2026-05-26 01:11:47 - Validation error: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.financemanager.dto.ApiResponse> com.financemanager.controller.CategoryController.createCategory(com.financemanager.dto.CategoryRequest): [Field error in object 'categoryRequest' on field 'name': rejected value []; codes [NotBlank.categoryRequest.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [categoryRequest.name,name]; arguments []; default message [name]]; default message [Category name is required]] 
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/categories
+       Parameters = {_csrf=[N_WjiC0InyWxt4C-nBPyIz4-P_Ea5rc8QC0Gn_rubmvON_LKDpPAuR9sqEOcjrSI-j7GQAoNEpAt0YURdEk_q5nYWV2oVZP-]}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"28"]
+             Body = {"name":"","type":"EXPENSE"}
+    Session Attrs = {SPRING_SECURITY_CONTEXT=SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]}
+
+Handler:
+             Type = com.financemanager.controller.CategoryController
+           Method = com.financemanager.controller.CategoryController#createCategory(CategoryRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = org.springframework.web.bind.MethodArgumentNotValidException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 400
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"success":false,"message":"Validation failed","data":{"name":"Category name is required"},"timestamp":"2026-05-26T01:11:47.39567111"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-26 01:11:47 - Created HttpSession as SecurityContext is non-default
+2026-05-26 01:11:47 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@6bbcb69f]
+2026-05-26 01:11:47 - Securing DELETE /api/categories/Groceries
+2026-05-26 01:11:47 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:47 - Secured DELETE /api/categories/Groceries
+2026-05-26 01:11:47 - Delete category request: Groceries
+
+MockHttpServletRequest:
+      HTTP Method = DELETE
+      Request URI = /api/categories/Groceries
+       Parameters = {_csrf=[l1ZUvBEGAlA2dfvSCiPnDqFnsglxIEdW6nNCZqWIek5Ff_YnpmEwinVnYzQbQc7iPg7TNpgBn2hHECZ7i0B1AJbqGXp8HZQU]}
+          Headers = []
+             Body = null
+    Session Attrs = {SPRING_SECURITY_CONTEXT=SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]}
+
+Handler:
+             Type = com.financemanager.controller.CategoryController
+           Method = com.financemanager.controller.CategoryController#deleteCategory(String)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"success":true,"message":"Category deleted successfully","data":null,"timestamp":"2026-05-26T01:11:47.483638591"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-26 01:11:47 - Created HttpSession as SecurityContext is non-default
+2026-05-26 01:11:47 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@c35b83c]
+2026-05-26 01:11:47 - Securing POST /api/categories
+2026-05-26 01:11:47 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:47 - Secured POST /api/categories
+2026-05-26 01:11:47 - Create category request: Groceries
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/categories
+       Parameters = {_csrf=[K3CpfKFQ3AHh8LxJJ7w5YGBvHPbKsyA3ogNiVjSgnGtvkV2gTkaeScQ17THMwop5RJENAgEOMc_z1hkaxmZUMFWXpFwNoGTF]}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"37"]
+             Body = {"name":"Groceries","type":"EXPENSE"}
+    Session Attrs = {SPRING_SECURITY_CONTEXT=SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]}
+
+Handler:
+             Type = com.financemanager.controller.CategoryController
+           Method = com.financemanager.controller.CategoryController#createCategory(CategoryRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 201
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"success":true,"message":"Category created successfully","data":{"id":1,"name":"Groceries","type":"EXPENSE","isCustom":true,"createdAt":"2026-05-26T01:11:47.492130403"},"timestamp":"2026-05-26T01:11:47.501589504"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-26 01:11:47 - Created HttpSession as SecurityContext is non-default
+2026-05-26 01:11:47 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@28e9f6b8]
+2026-05-26 01:11:47 - Securing GET /api/categories
+2026-05-26 01:11:47 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:47 - Secured GET /api/categories
+2026-05-26 01:11:47 - Get all categories request
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/categories
+       Parameters = {}
+          Headers = []
+             Body = null
+    Session Attrs = {SPRING_SECURITY_CONTEXT=SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]}
+
+Handler:
+             Type = com.financemanager.controller.CategoryController
+           Method = com.financemanager.controller.CategoryController#getAllCategories()
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"success":true,"message":"Categories retrieved successfully","data":[{"id":1,"name":"Groceries","type":"EXPENSE","isCustom":true,"createdAt":"2026-05-26T01:11:47.513731326"}],"timestamp":"2026-05-26T01:11:47.516304101"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.722 s - in com.financemanager.controller.CategoryControllerTest
+[INFO] Running com.financemanager.controller.TransactionControllerTest
+2026-05-26 01:11:47 - Could not detect default configuration classes for test class [com.financemanager.controller.TransactionControllerTest]: TransactionControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-26 01:11:47 - Found @SpringBootConfiguration com.financemanager.PersonalFinanceManagerApplication for test class com.financemanager.controller.TransactionControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-05-26 01:11:47 - Starting TransactionControllerTest using Java 17.0.19 with PID 92487 (started by naman in /home/naman/aman_tiwari/personal-finance-manager)
+2026-05-26 01:11:47 - Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-05-26 01:11:47 - No active profile set, falling back to 1 default profile: "default"
+2026-05-26 01:11:47 - 
+
+Using generated security password: d3e225e6-c63a-469e-a017-b851add7dfa2
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-05-26 01:11:47 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@159c9c91, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@71e32098, org.springframework.security.web.context.SecurityContextHolderFilter@7def2e4f, org.springframework.security.web.header.HeaderWriterFilter@675790ca, org.springframework.web.filter.CorsFilter@385d9880, org.springframework.security.web.csrf.CsrfFilter@101d4a4e, org.springframework.security.web.authentication.logout.LogoutFilter@289f9094, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@2abc6965, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@792dc1fc, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@497c267a, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@149ca998, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7da4486, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@22a7d4a2, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@38f553d0, org.springframework.security.web.access.ExceptionTranslationFilter@46dc6087, org.springframework.security.web.access.intercept.AuthorizationFilter@7ef35d1f]
+2026-05-26 01:11:47 - Initializing Spring TestDispatcherServlet ''
+2026-05-26 01:11:47 - Initializing Servlet ''
+2026-05-26 01:11:47 - Completed initialization in 0 ms
+2026-05-26 01:11:47 - Started TransactionControllerTest in 0.21 seconds (process running for 3.437)
+2026-05-26 01:11:47 - Created HttpSession as SecurityContext is non-default
+2026-05-26 01:11:47 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@22d72c99]
+2026-05-26 01:11:47 - Securing GET /api/transactions
+2026-05-26 01:11:47 - Cache miss for REQUEST dispatch to '/api/transactions' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-05-26 01:11:47 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:47 - Secured GET /api/transactions
+2026-05-26 01:11:47 - Get all transactions request - page: 0, size: 10
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/transactions
+       Parameters = {}
+          Headers = []
+             Body = null
+    Session Attrs = {SPRING_SECURITY_CONTEXT=SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]}
+
+Handler:
+             Type = com.financemanager.controller.TransactionController
+           Method = com.financemanager.controller.TransactionController#getAllTransactions(int, int)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"success":true,"message":"Transactions retrieved successfully","data":{"isFirst":true,"pageNumber":0,"isLast":true,"totalPages":1,"pageSize":1,"content":[{"id":1,"amount":50.00,"date":"2026-05-26","description":"Grocery shopping","type":"EXPENSE","categoryId":1,"categoryName":"Food","createdAt":"2026-05-26T01:11:47.756923214","updatedAt":"2026-05-26T01:11:47.756931541"}],"totalElements":1},"timestamp":"2026-05-26T01:11:47.764782003"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-26 01:11:47 - Created HttpSession as SecurityContext is non-default
+2026-05-26 01:11:47 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@24287e5e]
+2026-05-26 01:11:47 - Securing GET /api/transactions/1
+2026-05-26 01:11:47 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:47 - Secured GET /api/transactions/1
+2026-05-26 01:11:47 - Get transaction by ID: 1
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /api/transactions/1
+       Parameters = {}
+          Headers = []
+             Body = null
+    Session Attrs = {SPRING_SECURITY_CONTEXT=SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]}
+
+Handler:
+             Type = com.financemanager.controller.TransactionController
+           Method = com.financemanager.controller.TransactionController#getTransactionById(Long)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"success":true,"message":"Transaction retrieved successfully","data":{"id":1,"amount":50.00,"date":"2026-05-26","description":"Grocery shopping","type":"EXPENSE","categoryId":1,"categoryName":"Food","createdAt":"2026-05-26T01:11:47.778711071","updatedAt":"2026-05-26T01:11:47.77871694"},"timestamp":"2026-05-26T01:11:47.781559407"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-26 01:11:47 - Created HttpSession as SecurityContext is non-default
+2026-05-26 01:11:47 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@962e8c5]
+2026-05-26 01:11:47 - Securing PUT /api/transactions/1
+2026-05-26 01:11:47 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:47 - Secured PUT /api/transactions/1
+2026-05-26 01:11:47 - Update transaction request - ID: 1
+
+MockHttpServletRequest:
+      HTTP Method = PUT
+      Request URI = /api/transactions/1
+       Parameters = {_csrf=[ohi38kg8szhDO0zHvVdJMhq8sFkvFW5meKae0vHzI6NkC7odxn2ClH0Mh1luD3n3jnp9Ay-KnTgaIw9LTsWv5sHCFJZcb94l]}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"101"]
+             Body = {"amount":50.00,"date":"2026-05-26","description":"Grocery shopping","type":"EXPENSE","categoryId":1}
+    Session Attrs = {SPRING_SECURITY_CONTEXT=SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]}
+
+Handler:
+             Type = com.financemanager.controller.TransactionController
+           Method = com.financemanager.controller.TransactionController#updateTransaction(Long, TransactionRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"success":true,"message":"Transaction updated successfully","data":{"id":1,"amount":50.00,"date":"2026-05-26","description":"Grocery shopping","type":"EXPENSE","categoryId":1,"categoryName":"Food","createdAt":"2026-05-26T01:11:47.787370007","updatedAt":"2026-05-26T01:11:47.787375582"},"timestamp":"2026-05-26T01:11:47.803066211"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-26 01:11:47 - Created HttpSession as SecurityContext is non-default
+2026-05-26 01:11:47 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@5ef53e42]
+2026-05-26 01:11:47 - Securing POST /api/transactions
+2026-05-26 01:11:47 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:47 - Secured POST /api/transactions
+2026-05-26 01:11:47 - Create transaction request with amount: 50.00
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/transactions
+       Parameters = {_csrf=[Ds0RQUZprwQAiIM64A4lxUm4P_VABHVY02Y1W6OICfVzM2Oga6h3JHReyjQt6-Jb2SMR9C-PEpd4ZxF15FAMOpe8PMJBAgWU]}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"101"]
+             Body = {"amount":50.00,"date":"2026-05-26","description":"Grocery shopping","type":"EXPENSE","categoryId":1}
+    Session Attrs = {SPRING_SECURITY_CONTEXT=SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]}
+
+Handler:
+             Type = com.financemanager.controller.TransactionController
+           Method = com.financemanager.controller.TransactionController#createTransaction(TransactionRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 201
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"success":true,"message":"Transaction created successfully","data":{"id":1,"amount":50.00,"date":"2026-05-26","description":"Grocery shopping","type":"EXPENSE","categoryId":1,"categoryName":"Food","createdAt":"2026-05-26T01:11:47.809250752","updatedAt":"2026-05-26T01:11:47.809256157"},"timestamp":"2026-05-26T01:11:47.812416053"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-26 01:11:47 - Created HttpSession as SecurityContext is non-default
+2026-05-26 01:11:47 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@5cf4023d]
+2026-05-26 01:11:47 - Securing POST /api/transactions
+2026-05-26 01:11:47 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:47 - Secured POST /api/transactions
+2026-05-26 01:11:47 - Validation error: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.financemanager.dto.ApiResponse> com.financemanager.controller.TransactionController.createTransaction(com.financemanager.dto.TransactionRequest): [Field error in object 'transactionRequest' on field 'amount': rejected value [-10.00]; codes [DecimalMin.transactionRequest.amount,DecimalMin.amount,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [transactionRequest.amount,amount]; arguments []; default message [amount],true,0.01]; default message [Amount must be greater than 0]] 
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/transactions
+       Parameters = {_csrf=[Lc5W-5UkcSLCq-5b0A8z2-Et8oDAoDJ48jKnOueFayv3BA_dHv03yqdGFRbvydxttCIHvoNM37mlkgpVylHBDtCwXk-VN2q-]}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"102"]
+             Body = {"amount":-10.00,"date":"2026-05-26","description":"Grocery shopping","type":"EXPENSE","categoryId":1}
+    Session Attrs = {SPRING_SECURITY_CONTEXT=SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]}
+
+Handler:
+             Type = com.financemanager.controller.TransactionController
+           Method = com.financemanager.controller.TransactionController#createTransaction(TransactionRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = org.springframework.web.bind.MethodArgumentNotValidException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 400
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"success":false,"message":"Validation failed","data":{"amount":"Amount must be greater than 0"},"timestamp":"2026-05-26T01:11:47.821663704"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-26 01:11:47 - Created HttpSession as SecurityContext is non-default
+2026-05-26 01:11:47 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@7cd91400]
+2026-05-26 01:11:47 - Securing DELETE /api/transactions/1
+2026-05-26 01:11:47 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:47 - Secured DELETE /api/transactions/1
+2026-05-26 01:11:47 - Delete transaction request - ID: 1
+
+MockHttpServletRequest:
+      HTTP Method = DELETE
+      Request URI = /api/transactions/1
+       Parameters = {_csrf=[w9oBGjlBdTUQOewDHSTl2AWBegrEiafl9ELmsPmTLOmxx-yZ9epleVhzRgw9DNU6LAnR6zG2V2ulsJ_IkHSF1Z-nT9uHod-q]}
+          Headers = []
+             Body = null
+    Session Attrs = {SPRING_SECURITY_CONTEXT=SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]}
+
+Handler:
+             Type = com.financemanager.controller.TransactionController
+           Method = com.financemanager.controller.TransactionController#deleteTransaction(Long)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", X-Frame-Options:"DENY"]
+     Content type = application/json
+             Body = {"success":true,"message":"Transaction deleted successfully","data":null,"timestamp":"2026-05-26T01:11:47.827990903"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.301 s - in com.financemanager.controller.TransactionControllerTest
+[INFO] Running com.financemanager.controller.AuthControllerTest
+2026-05-26 01:11:47 - Could not detect default configuration classes for test class [com.financemanager.controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-05-26 01:11:47 - Found @SpringBootConfiguration com.financemanager.PersonalFinanceManagerApplication for test class com.financemanager.controller.AuthControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-05-26 01:11:47 - Starting AuthControllerTest using Java 17.0.19 with PID 92487 (started by naman in /home/naman/aman_tiwari/personal-finance-manager)
+2026-05-26 01:11:47 - Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-05-26 01:11:47 - No active profile set, falling back to 1 default profile: "default"
+2026-05-26 01:11:48 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-26 01:11:48 - Finished Spring Data repository scanning in 24 ms. Found 4 JPA repository interfaces.
+2026-05-26 01:11:48 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-26 01:11:48 - HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-05-26 01:11:48 - HHH000026: Second-level cache disabled
+2026-05-26 01:11:48 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-26 01:11:48 - HikariPool-1 - Starting...
+2026-05-26 01:11:48 - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-05-26 01:11:48 - HikariPool-1 - Start completed.
+2026-05-26 01:11:48 - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-26 01:11:49 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-26 01:11:49 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-26 01:11:49 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-26 01:11:49 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-26 01:11:50 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@38ae445c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@d3e6b8f, org.springframework.security.web.context.SecurityContextHolderFilter@123c674d, org.springframework.security.web.header.HeaderWriterFilter@75241e97, org.springframework.web.filter.CorsFilter@48658395, org.springframework.security.web.authentication.logout.LogoutFilter@4b0fd54b, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4739033b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1142224b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@c7aac9b, org.springframework.security.web.session.SessionManagementFilter@178792cf, org.springframework.security.web.access.ExceptionTranslationFilter@1db311bb, org.springframework.security.web.access.intercept.AuthorizationFilter@44f0156f]
+2026-05-26 01:11:50 - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-05-26 01:11:50 - Initializing Spring TestDispatcherServlet ''
+2026-05-26 01:11:50 - Initializing Servlet ''
+2026-05-26 01:11:50 - Completed initialization in 0 ms
+2026-05-26 01:11:50 - Started AuthControllerTest in 2.285 seconds (process running for 5.813)
+2026-05-26 01:11:50 - Did not store anonymous SecurityContext
+2026-05-26 01:11:50 - Securing POST /api/auth/register
+2026-05-26 01:11:50 - Cache miss for REQUEST dispatch to '/api/auth/register' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-05-26 01:11:50 - Secured POST /api/auth/register
+2026-05-26 01:11:50 - Validation error: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.financemanager.dto.ApiResponse> com.financemanager.controller.AuthController.register(com.financemanager.dto.RegisterRequest): [Field error in object 'registerRequest' on field 'email': rejected value [invalid-email]; codes [Email.registerRequest.email,Email.email,Email.java.lang.String,Email]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@1d85cf39,.*]; default message [Email should be valid]] 
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/auth/register
+       Parameters = {_csrf=[xXCeI4iv7HQ3vF2EiQnsQ7F1cE8ILit38IBskChl5Odd2gi2_UaoEbuZjhIaim3huSTYcYNBXS5uSBxaybFZ8xgH0oFtvz3X]}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"100"]
+             Body = {"email":"invalid-email","password":"password123","fullName":"Test User","phoneNumber":"1234567890"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.financemanager.controller.AuthController
+           Method = com.financemanager.controller.AuthController#register(RegisterRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = org.springframework.web.bind.MethodArgumentNotValidException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 400
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0"]
+     Content type = application/json
+             Body = {"success":false,"message":"Validation failed","data":{"email":"Email should be valid"},"timestamp":"2026-05-26T01:11:50.145351845"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-26 01:11:50 - Did not store anonymous SecurityContext
+2026-05-26 01:11:50 - Securing POST /api/auth/login
+2026-05-26 01:11:50 - Secured POST /api/auth/login
+2026-05-26 01:11:50 - Login request for email: test@example.com
+2026-05-26 01:11:50 - Session created for user: test@example.com
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/auth/login
+       Parameters = {_csrf=[RAq0KKuCfNVuOE4luND10U0XJM7iPoZbWINHuWpruT2r1VLoIjPWGpy6HbdDCy1BiP3B4ix1CazSD7V2YLR_jVMI3QSY7WTZ]}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"53"]
+             Body = {"email":"test@example.com","password":"password123"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.financemanager.controller.AuthController
+           Method = com.financemanager.controller.AuthController#login(LoginRequest, HttpSession)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0"]
+     Content type = application/json
+             Body = {"success":true,"message":"User logged in successfully","data":{"id":1,"email":"test@example.com","fullName":"Test User","phoneNumber":"1234567890","active":true,"createdAt":"2026-05-26T01:11:50.15208952","updatedAt":"2026-05-26T01:11:50.152102742"},"timestamp":"2026-05-26T01:11:50.163980028"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-26 01:11:50 - Created HttpSession as SecurityContext is non-default
+2026-05-26 01:11:50 - Stored SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]] to HttpSession [org.springframework.mock.web.MockHttpSession@222c5e06]
+2026-05-26 01:11:50 - Securing POST /api/auth/logout
+2026-05-26 01:11:50 - Retrieved SecurityContextImpl [Authentication=UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:50 - Logging out [UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=test@example.com, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=null, Granted Authorities=[ROLE_USER]]]
+2026-05-26 01:11:50 - Invalidated session 12
+2026-05-26 01:11:50 - Redirecting to /
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/auth/logout
+       Parameters = {_csrf=[lkFHb9kuQoSdyqZJMvSxphJpPn3-5LlrjsKj3-PLsnl7Zlap83IkV-9Ld72wq5J-V9mFliIMExyf0YFGuveU6tTz1ktJX2-e]}
+          Headers = []
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = null
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 302
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", Location:"/"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = /
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/auth/logout
+       Parameters = {_csrf=[lkFHb9kuQoSdyqZJMvSxphJpPn3-5LlrjsKj3-PLsnl7Zlap83IkV-9Ld72wq5J-V9mFliIMExyf0YFGuveU6tTz1ktJX2-e]}
+          Headers = []
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = null
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 302
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0", Location:"/"]
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = /
+          Cookies = []
+2026-05-26 01:11:50 - Did not store anonymous SecurityContext
+2026-05-26 01:11:50 - Securing POST /api/auth/register
+2026-05-26 01:11:50 - Secured POST /api/auth/register
+2026-05-26 01:11:50 - Validation error: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.financemanager.dto.ApiResponse> com.financemanager.controller.AuthController.register(com.financemanager.dto.RegisterRequest): [Field error in object 'registerRequest' on field 'password': rejected value [short]; codes [Size.registerRequest.password,Size.password,Size.java.lang.String,Size]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [registerRequest.password,password]; arguments []; default message [password],2147483647,8]; default message [Password must be at least 8 characters long]] 
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/auth/register
+       Parameters = {_csrf=[UsaqFQ7Pnhk4mKZ_WJTw5qAFvdvzTY0xzahchWep3rHDgJdzY6DLd2_5rHsVr5AdarnE15k9kOLDfrkc-so65FOduNPz4fRA]}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"97"]
+             Body = {"email":"test@example.com","password":"short","fullName":"Test User","phoneNumber":"1234567890"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.financemanager.controller.AuthController
+           Method = com.financemanager.controller.AuthController#register(RegisterRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = org.springframework.web.bind.MethodArgumentNotValidException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 400
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0"]
+     Content type = application/json
+             Body = {"success":false,"message":"Validation failed","data":{"password":"Password must be at least 8 characters long"},"timestamp":"2026-05-26T01:11:50.180095115"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+2026-05-26 01:11:50 - Did not store anonymous SecurityContext
+2026-05-26 01:11:50 - Securing POST /api/auth/register
+2026-05-26 01:11:50 - Secured POST /api/auth/register
+2026-05-26 01:11:50 - Register request for email: test@example.com
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /api/auth/register
+       Parameters = {_csrf=[BaBxP_o4LjJ1GJ4k7pNkEZKdyJodJzY6yPSAQbr3Jjc53EaiM5JIWskKGVZYLa4U2b5QKfb_5aMsEw4XrsOycNzFHw8M7HOR]}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"103"]
+             Body = {"email":"test@example.com","password":"password123","fullName":"Test User","phoneNumber":"1234567890"}
+    Session Attrs = {}
+
+Handler:
+             Type = com.financemanager.controller.AuthController
+           Method = com.financemanager.controller.AuthController#register(RegisterRequest)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 201
+    Error message = null
+          Headers = [Vary:"Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers", Content-Type:"application/json", X-Content-Type-Options:"nosniff", X-XSS-Protection:"0", Cache-Control:"no-cache, no-store, max-age=0, must-revalidate", Pragma:"no-cache", Expires:"0"]
+     Content type = application/json
+             Body = {"success":true,"message":"User registered successfully","data":{"id":1,"email":"test@example.com","fullName":"Test User","phoneNumber":"1234567890","active":true,"createdAt":"2026-05-26T01:11:50.183687299","updatedAt":"2026-05-26T01:11:50.183701355"},"timestamp":"2026-05-26T01:11:50.185916144"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[ERROR] Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 2.355 s <<< FAILURE! - in com.financemanager.controller.AuthControllerTest
+[ERROR] com.financemanager.controller.AuthControllerTest.testLogoutSuccess  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<302>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:59)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:122)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:637)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at com.financemanager.controller.AuthControllerTest.testLogoutSuccess(AuthControllerTest.java:137)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
+[INFO] Running com.financemanager.service.SavingsGoalServiceTest
+2026-05-26 01:11:50 - Fetching savings goal by ID: 1
+2026-05-26 01:11:50 - Deleting savings goal ID: 1
+2026-05-26 01:11:50 - Fetching all savings goals for current user
+2026-05-26 01:11:50 - Fetching savings goal by ID: 1
+2026-05-26 01:11:50 - Creating savings goal: Emergency Fund
+2026-05-26 01:11:50 - Savings goal created successfully with ID: 1
+2026-05-26 01:11:50 - Deleting savings goal ID: 1
+2026-05-26 01:11:50 - Savings goal deleted successfully: 1
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.169 s - in com.financemanager.service.SavingsGoalServiceTest
+[INFO] Running com.financemanager.service.AuthServiceTest
+2026-05-26 01:11:50 - User login attempt for email: test@example.com
+2026-05-26 01:11:50 - User logged in successfully: test@example.com
+2026-05-26 01:11:50 - Registering new user with email: test@example.com
+2026-05-26 01:11:50 - Registering new user with email: test@example.com
+2026-05-26 01:11:50 - User registered successfully with email: test@example.com
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.126 s - in com.financemanager.service.AuthServiceTest
+[INFO] Running com.financemanager.service.TransactionServiceTest
+2026-05-26 01:11:50 - Deleting transaction ID: 1
+2026-05-26 01:11:50 - Fetching all transactions for current user with pagination
+2026-05-26 01:11:50 - Fetching transaction by ID: 1
+2026-05-26 01:11:50 - Creating transaction with amount: 50.00 and type: EXPENSE
+2026-05-26 01:11:50 - Transaction created successfully with ID: 1
+2026-05-26 01:11:50 - Deleting transaction ID: 1
+2026-05-26 01:11:50 - Transaction deleted successfully: 1
+2026-05-26 01:11:50 - Fetching transaction by ID: 1
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s - in com.financemanager.service.TransactionServiceTest
+[INFO] Running com.financemanager.service.CategoryServiceTest
+2026-05-26 01:11:50 - Deleting category: CustomCat
+2026-05-26 01:11:50 - Category deleted successfully: CustomCat
+2026-05-26 01:11:50 - Deleting category: Food
+2026-05-26 01:11:50 - Creating category: Groceries
+2026-05-26 01:11:50 - Creating category: Groceries
+2026-05-26 01:11:50 - Category created successfully: Groceries
+2026-05-26 01:11:50 - Fetching category by ID: 1
+2026-05-26 01:11:50 - Fetching all categories for current user
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.05 s - in com.financemanager.service.CategoryServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   AuthControllerTest.testLogoutSuccess:137 Status expected:<200> but was:<302>
+[INFO] 
+[ERROR] Tests run: 36, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.079 s
+[INFO] Finished at: 2026-05-26T01:11:50+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.0.0-M9:test (default-test) on project personal-finance-manager: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /home/naman/aman_tiwari/personal-finance-manager/target/surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
