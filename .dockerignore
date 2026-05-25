@@ -1,0 +1,31 @@
+# Git files
+.git
+.gitignore
+
+# Maven
+target/
+.m2/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Documentation
+README.md
+*.md
+
+# Test reports
+test_output.txt
+TEST_REPORT.md
+IMPLEMENTATION_CHECKLIST.md
+PROJECT_SUMMARY.md
+
+# Cookies and other files
+cookies.txt
+
+# Build scripts
+build_and_test.sh
